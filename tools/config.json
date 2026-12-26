@@ -1,0 +1,33 @@
+{
+ "n": 4692,
+ "name": "Maker Fairs Chronicler",
+ "function": "maker fairs chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#80ffdb",
+ "layout": "stack",
+ "port": 46920,
+ "defaults": [
+  40.0,
+  10.0,
+  3.0,
+  9.0
+ ],
+ "result": [
+  30.0,
+  3.33,
+  37.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (fair exhibits)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 V44 M96 96 V44 M14 44 L60 20 L106 44 M14 44 h92\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 96 V68 h32 v28 M60 20 v12\" stroke=\"#80ffdb\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"38\" r=\"5\" fill=\"#80ffdb\"/></svg>"
+}
